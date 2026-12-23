@@ -2,7 +2,7 @@ import { PrismaClient } from "@prisma/client";
 
 const prisma = new PrismaClient();
 
-// 실제 견적서 2종(박목수 열린견적, 모빌인테리어)의 공사 구조 교집합 기반 표준 공사 체계
+// 실제 견적서들의 공사 구조 교집합 기반 표준 공사 체계
 const CATEGORIES: { key: string; name: string; subs: string[] }[] = [
   { key: "scaffold", name: "가설·신고", subs: ["공사 신고·행위허가", "입주민 동의", "승강기·동선 보양"] },
   { key: "demolition", name: "철거·폐기물", subs: ["욕실 철거", "싱크대·가구 철거", "바닥재 철거", "몰딩·문틀 철거", "폐기물 처리"] },
